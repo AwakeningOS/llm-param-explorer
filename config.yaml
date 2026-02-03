@@ -1,0 +1,34 @@
+# === Target model (the model being tuned) ===
+model:
+  name: "Qwen/Qwen3-8B"
+  dtype: "float16"
+  device: "cuda"
+  fallback_model: "Qwen/Qwen3-4B"
+
+# === Evaluation provider (the model that judges responses) ===
+# Supported providers:
+#   anthropic     - Claude (ANTHROPIC_API_KEY)
+#   openai        - GPT (OPENAI_API_KEY)
+#   gemini        - Gemini native SDK (GEMINI_API_KEY)
+#   gemini-openai - Gemini via OpenAI compat (GEMINI_API_KEY) [recommended]
+#   moonshot      - Kimi/Moonshot (MOONSHOT_API_KEY)
+#   deepseek      - DeepSeek (DEEPSEEK_API_KEY)
+#   custom        - Any OpenAI-compatible endpoint (LLM_API_KEY + base_url)
+evaluation:
+  provider: "gemini-openai"
+  # model: "gemini-2.5-flash"  # override provider default
+  questions_path: "data/questions.json"
+
+optimization:
+  n_trials: 1000
+  timeout_hours: null
+  seed: 42
+
+logging:
+  log_dir: "logs"
+  save_responses_every: 100
+  checkpoint_every: 100
+
+analysis:
+  correlation_threshold: 0.2
+  top_k_params: 10

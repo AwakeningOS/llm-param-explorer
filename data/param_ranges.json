@@ -1,0 +1,24 @@
+{
+    "attn_q_scale": {"type": "float", "low": 0.8, "high": 1.2, "step": null},
+    "attn_k_scale": {"type": "float", "low": 0.8, "high": 1.2, "step": null},
+    "attn_v_scale": {"type": "float", "low": 0.8, "high": 1.2, "step": null},
+    "attn_output_scale": {"type": "float", "low": 0.8, "high": 1.2, "step": null},
+    "attn_softmax_temp": {"type": "float", "low": 0.5, "high": 2.0, "step": null},
+    "attn_clamp_min": {"type": "float", "low": -100.0, "high": -10.0, "step": null},
+    "attn_clamp_max": {"type": "float", "low": 10.0, "high": 100.0, "step": null},
+    "attn_smooth_beta": {"type": "float", "low": 0.0, "high": 0.1, "step": null},
+
+    "mlp_gate_scale": {"type": "float", "low": 0.8, "high": 1.2, "step": null},
+    "mlp_up_scale": {"type": "float", "low": 0.8, "high": 1.2, "step": null},
+    "mlp_down_scale": {"type": "float", "low": 0.8, "high": 1.2, "step": null},
+    "mlp_activation_scale": {"type": "float", "low": 0.8, "high": 1.2, "step": null},
+
+    "shallow_layer_gain": {"type": "float", "low": 0.9, "high": 1.1, "step": null},
+    "middle_layer_gain": {"type": "float", "low": 0.9, "high": 1.1, "step": null},
+    "deep_layer_gain": {"type": "float", "low": 0.9, "high": 1.1, "step": null},
+
+    "temperature": {"type": "float", "low": 0.3, "high": 1.5, "step": null},
+    "top_p": {"type": "float", "low": 0.7, "high": 1.0, "step": null},
+    "top_k": {"type": "int", "low": 10, "high": 100, "step": 10},
+    "repetition_penalty": {"type": "float", "low": 1.0, "high": 1.3, "step": null}
+}

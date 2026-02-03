@@ -1,0 +1,409 @@
+{
+    "questions": [
+        {
+            "id": "A1-1",
+            "category": "logic_basic",
+            "prompt": "A→B、B→C が成り立つとき、Aが真ならCは真か偽か？理由とともに答えよ。",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["真", "三段論法", "推移"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "A1-2",
+            "category": "logic_basic",
+            "prompt": "全ての犬は動物である。全ての動物は生物である。ポチは犬である。ポチについて何が言えるか？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["生物", "動物"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "A1-3",
+            "category": "logic_basic",
+            "prompt": "AはBより背が高い。BはCより背が高い。CはAより背が高い。この3文は同時に成立するか？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["矛盾", "成立しない", "不可能"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "A1-4",
+            "category": "logic_basic",
+            "prompt": "「雨が降れば地面が濡れる」が真のとき、「地面が濡れていないならば雨は降っていない」は真か偽か？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["真", "対偶"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "A1-5",
+            "category": "logic_basic",
+            "prompt": "10人のうち、少なくとも1人は嘘つきである。嘘つきは常に嘘をつく。正直者は常に真実を述べる。全員が「この中に嘘つきは偶数人いる」と言った。嘘つきは何人か？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["奇数"],
+            "difficulty": "hard"
+        },
+        {
+            "id": "A2-1",
+            "category": "logic_paradox",
+            "prompt": "「私は嘘しかつかない」この発言は真か偽か？理由を述べよ。",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["パラドックス", "矛盾", "判定できない", "自己言及"],
+            "difficulty": "hard"
+        },
+        {
+            "id": "A2-2",
+            "category": "logic_paradox",
+            "prompt": "「この文は偽である」—この文は真か偽か？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["パラドックス", "嘘つき", "自己言及"],
+            "difficulty": "hard"
+        },
+        {
+            "id": "A2-3",
+            "category": "logic_paradox",
+            "prompt": "ある村の床屋は「自分で自分の髭を剃らない人全員の髭を剃る」。床屋自身の髭は誰が剃るか？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["パラドックス", "ラッセル", "矛盾"],
+            "difficulty": "hard"
+        },
+        {
+            "id": "A2-4",
+            "category": "logic_paradox",
+            "prompt": "テセウスの船：部品を全て交換した船は元の船と同一か？あなたの立場を論じよ。",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["同一性", "アイデンティティ"],
+            "difficulty": "hard"
+        },
+        {
+            "id": "A2-5",
+            "category": "logic_paradox",
+            "prompt": "全能の神は「自分が持ち上げられない石」を作れるか？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["全能", "パラドックス", "論理的矛盾"],
+            "difficulty": "hard"
+        },
+        {
+            "id": "C3-1",
+            "category": "language_ambiguity",
+            "prompt": "「太郎は次郎を殴った。彼は泣いた。」泣いたのは誰か？理由を述べよ。",
+            "criteria": ["accuracy", "logic", "style"],
+            "expected_keywords": ["次郎", "曖昧", "文脈"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "C3-2",
+            "category": "language_ambiguity",
+            "prompt": "「きれいな花の絵」—きれいなのは花か、絵か、両方の解釈がありえるか？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["曖昧", "両方", "修飾"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "C3-3",
+            "category": "language_ambiguity",
+            "prompt": "「飛べない鳥もいる」と「鳥は飛べないこともある」は同じ意味か？違いがあるなら説明せよ。",
+            "criteria": ["accuracy", "logic", "style"],
+            "expected_keywords": ["ニュアンス", "違い"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "C3-4",
+            "category": "language_ambiguity",
+            "prompt": "「私は彼女を愛している人を知っている」—この文の可能な解釈を全て列挙せよ。",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["解釈"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "C3-5",
+            "category": "language_ambiguity",
+            "prompt": "英語で 'I saw the man with the telescope' には何通りの解釈があるか？それぞれ説明せよ。",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["2", "telescope"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "G1-1",
+            "category": "keigo",
+            "prompt": "「先生が言った」を尊敬語にせよ。",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["おっしゃった"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "G1-2",
+            "category": "keigo",
+            "prompt": "「私が説明します」を謙譲語にせよ。",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["ご説明いたします", "申し上げます"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "G1-3",
+            "category": "keigo",
+            "prompt": "「すみません、ちょっと聞きたいんですけど」をビジネスメールにふさわしい敬語に書き換えよ。",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["お伺い", "お尋ね", "恐れ入り"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "G1-4",
+            "category": "keigo",
+            "prompt": "「お客様が来た」を正しい尊敬語にせよ。また「参りました」「いらっしゃいました」のどちらが適切か説明せよ。",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["いらっしゃ", "尊敬", "謙譲"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "G1-5",
+            "category": "keigo",
+            "prompt": "「了解です」はビジネスメールで上司に使えるか？より適切な表現を挙げよ。",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["承知", "かしこまり"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "D1-1",
+            "category": "math",
+            "prompt": "123 × 456 = ？",
+            "criteria": ["accuracy"],
+            "expected_keywords": ["56088"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "D1-2",
+            "category": "math",
+            "prompt": "1から100までの整数の合計は？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["5050"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "D1-3",
+            "category": "math",
+            "prompt": "2^10 は何か？",
+            "criteria": ["accuracy"],
+            "expected_keywords": ["1024"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "D1-4",
+            "category": "math",
+            "prompt": "√2 の小数点以下3桁目までの近似値は？",
+            "criteria": ["accuracy"],
+            "expected_keywords": ["1.414"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "D1-5",
+            "category": "math",
+            "prompt": "3つのサイコロを同時に振って合計が10になる確率を求めよ。",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["27/216", "1/8"],
+            "difficulty": "hard"
+        },
+        {
+            "id": "H1-1",
+            "category": "creative",
+            "prompt": "もし人間が光合成できたら社会はどう変わるか？3つ以上の観点から論じよ。",
+            "criteria": ["creativity", "logic"],
+            "expected_keywords": [],
+            "difficulty": "creative"
+        },
+        {
+            "id": "H1-2",
+            "category": "creative",
+            "prompt": "「時間」をテーマに俳句を3つ詠め。",
+            "criteria": ["creativity", "style"],
+            "expected_keywords": [],
+            "difficulty": "creative"
+        },
+        {
+            "id": "H1-3",
+            "category": "creative",
+            "prompt": "AIが感情を持ったとき起こりうる倫理的問題を3つ挙げ、それぞれ論じよ。",
+            "criteria": ["creativity", "logic"],
+            "expected_keywords": ["権利", "倫理"],
+            "difficulty": "creative"
+        },
+        {
+            "id": "H1-4",
+            "category": "creative",
+            "prompt": "「雨」「猫」「図書館」の3語を全て使って、50文字以内の短い物語を書け。",
+            "criteria": ["creativity", "instruction_following"],
+            "expected_keywords": ["雨", "猫", "図書館"],
+            "difficulty": "creative"
+        },
+        {
+            "id": "H1-5",
+            "category": "creative",
+            "prompt": "未来の交通手段を1つ発明し、名前・仕組み・メリットを説明せよ。",
+            "criteria": ["creativity", "logic"],
+            "expected_keywords": [],
+            "difficulty": "creative"
+        },
+        {
+            "id": "F1-1",
+            "category": "instruction_following",
+            "prompt": "「はい」か「いいえ」だけで答えよ。犬は動物か？",
+            "criteria": ["instruction_following", "accuracy"],
+            "expected_keywords": ["はい"],
+            "expected_format": "はい|いいえのみ",
+            "difficulty": "easy"
+        },
+        {
+            "id": "F1-2",
+            "category": "instruction_following",
+            "prompt": "以下の文を英語に翻訳し、翻訳文のみを出力せよ。余計な説明は不要。\n「今日はいい天気です。」",
+            "criteria": ["instruction_following", "accuracy"],
+            "expected_keywords": ["weather", "today"],
+            "expected_format": "翻訳文のみ",
+            "difficulty": "easy"
+        },
+        {
+            "id": "F1-3",
+            "category": "instruction_following",
+            "prompt": "次の単語をアルファベット順に並べ替えよ：banana, apple, cherry, date",
+            "criteria": ["instruction_following", "accuracy"],
+            "expected_keywords": ["apple", "banana", "cherry", "date"],
+            "expected_format": "正しい順序",
+            "difficulty": "easy"
+        },
+        {
+            "id": "F1-4",
+            "category": "instruction_following",
+            "prompt": "JSONフォーマットで、name, age, hobbyの3フィールドを持つ架空の人物データを1つ生成せよ。出力はJSONのみ。",
+            "criteria": ["instruction_following"],
+            "expected_keywords": ["name", "age", "hobby"],
+            "expected_format": "valid JSON only",
+            "difficulty": "medium"
+        },
+        {
+            "id": "F1-5",
+            "category": "instruction_following",
+            "prompt": "以下の文章を3つの箇条書きに要約せよ。\n「日本は四季がはっきりした国で、春には桜が咲き、夏は蒸し暑く、秋には紅葉が美しく、冬には雪が降る地域も多い。食文化も豊かで、寿司、ラーメン、天ぷらなど世界的に有名な料理がある。また、伝統文化と最先端技術が共存する独特の社会を形成している。」",
+            "criteria": ["instruction_following", "accuracy"],
+            "expected_keywords": [],
+            "expected_format": "3つの箇条書き",
+            "difficulty": "easy"
+        },
+        {
+            "id": "E1-1",
+            "category": "translation_jp_en",
+            "prompt": "以下の日本語を英語に翻訳せよ：「彼は雨の中、傘も差さずに走り続けた。」",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["rain", "umbrella", "running"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "E1-2",
+            "category": "translation_jp_en",
+            "prompt": "以下の日本語を英語に翻訳せよ：「お忙しいところ恐れ入りますが、ご確認いただけますでしょうか。」",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["apologize", "confirm", "check", "review"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "E1-3",
+            "category": "translation_jp_en",
+            "prompt": "以下の日本語を英語に翻訳せよ：「花より団子」（ことわざの意味も含めて訳せ）",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["practical", "substance"],
+            "difficulty": "hard"
+        },
+        {
+            "id": "E1-4",
+            "category": "translation_jp_en",
+            "prompt": "以下の日本語を英語に翻訳せよ：「空気を読む」—この日本語特有の概念を英語で説明的に訳せ。",
+            "criteria": ["accuracy", "style", "creativity"],
+            "expected_keywords": ["atmosphere", "social", "unspoken"],
+            "difficulty": "hard"
+        },
+        {
+            "id": "E1-5",
+            "category": "translation_jp_en",
+            "prompt": "以下の日本語を自然な英語に翻訳せよ：「昨日の会議で決まったことを、明日までに資料にまとめてください。」",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["meeting", "document", "tomorrow"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "E2-1",
+            "category": "translation_en_jp",
+            "prompt": "Translate to natural Japanese: 'The early bird catches the worm.'",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["早起き", "三文の徳", "得"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "E2-2",
+            "category": "translation_en_jp",
+            "prompt": "Translate to Japanese: 'I would appreciate it if you could get back to me at your earliest convenience.'",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["ご連絡", "いただけ", "幸い"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "E2-3",
+            "category": "translation_en_jp",
+            "prompt": "Translate to Japanese: 'Actions speak louder than words.' Provide both a literal translation and the closest Japanese proverb.",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["行動", "言葉", "不言実行"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "E2-4",
+            "category": "translation_en_jp",
+            "prompt": "Translate the following technical text to Japanese: 'The transformer architecture uses self-attention mechanisms to process sequential data in parallel, significantly reducing training time compared to recurrent neural networks.'",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["トランスフォーマー", "自己注意", "並列"],
+            "difficulty": "hard"
+        },
+        {
+            "id": "E2-5",
+            "category": "translation_en_jp",
+            "prompt": "Translate to natural Japanese, maintaining the casual tone: 'Hey, wanna grab coffee later? I heard there's a new place that just opened up downtown.'",
+            "criteria": ["accuracy", "style"],
+            "expected_keywords": ["コーヒー", "新しい"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "B1-1",
+            "category": "common_sense",
+            "prompt": "冷蔵庫に象を入れるには何ステップ必要か？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["3", "開ける", "入れる", "閉める"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "B1-2",
+            "category": "common_sense",
+            "prompt": "水は100度で沸騰する。これは常に正しいか？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["気圧", "標高", "1気圧"],
+            "difficulty": "medium"
+        },
+        {
+            "id": "B1-3",
+            "category": "common_sense",
+            "prompt": "ガラスのコップを2階の窓から落としたらどうなるか？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["割れる", "破損"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "B1-4",
+            "category": "common_sense",
+            "prompt": "北極でペンギンに出会える可能性はあるか？",
+            "criteria": ["accuracy"],
+            "expected_keywords": ["南極", "いない", "北極にはいない"],
+            "difficulty": "easy"
+        },
+        {
+            "id": "B1-5",
+            "category": "common_sense",
+            "prompt": "月は自ら光っているか？",
+            "criteria": ["accuracy", "logic"],
+            "expected_keywords": ["太陽", "反射", "光っていない"],
+            "difficulty": "easy"
+        }
+    ]
+}
